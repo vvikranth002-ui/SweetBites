@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SweetBites</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+<style>
+body{
+margin:0;
+font-family:Georgia, serif;
+background:#eee;
+}
+
+.navbar{
+background:brown;
+color:white;
+padding:15px 40px;
+font-size:24px;
+font-weight:bold;
+}
+
+.hero{
+
+background:red;
+
+text-align:center;
+padding:90px 20px;
+color:white;
+
+}
+
+.hero h1{
+font-size:45px;
+}
+
+.hero button{
+
+padding:10px 20px;
+border:none;
+border-radius:8px;
+margin-top:15px;
+
+}
+.products{
+
+text-align:center;
+padding:40px;
+background:#eee;
+
+}
+
+.products h2{
+font-size:35px;
+margin-bottom:30px;
+}
+
+.card-container{
+
+display:flex;
+justify-content:center;
+gap:25px;
+flex-wrap:wrap;
+
+}
+
+.card{
+
+background:white;
+width:250px;
+border-radius:10px;
+border:2px solid brown;
+padding:20px;
+
+}
+
+.card img{
+
+width:150px;
+height:150px;
+object-fit:contain;
+
+}
+
+.card button{
+
+background:brown;
+color:white;
+border:none;
+padding:8px 15px;
+border-radius:6px;
+
+}
+
+.why{
+
+background:brown;
+color:white;
+padding:60px;
+
+border-top-right-radius:150px;
+border-bottom-right-radius:150px;
+
+width:70%;
+
+}
+
+.why h2{
+
+font-size:50px;
+
+}
+
+.price{
+
+text-align:center;
+padding:40px;
+
+}
+
+table{
+
+margin:auto;
+border-collapse:collapse;
+width:70%;
+background:white;
+
+}
+
+th{
+
+background:red;
+color:white;
+padding:10px;
+
+}
+
+td{
+
+border:1px solid gray;
+padding:15px;
+
+}
+.about{
+
+background:brown;
+color:white;
+text-align:center;
+padding:50px;
+
+}
+.contact{
+
+text-align:center;
+padding:40px;
+background-color:white;
+
+}
+
+.contact input,
+.contact textarea{
+
+margin:8px;
+padding:7px;
+
+}
+
+.contact button{
+
+padding:10px 20px;
+border-radius:8px;
+border:none;
+background-color: brown;
+color: white;
+}
+
+footer{
+
+background:black;
+color:white;
+text-align:center;
+padding:10px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+
+<div class="navbar">
+
+SweetBites <i class="fas fa-hamburger"></i>
+
+</div>
+
+<section class="hero">
+
+<h1>Welcome to SweetBytes</h1>
+
+<p>Here you can enjoy the food that you ever tasted food</p>
+
+<button>view more</button>
+
+</section>
+
+<section class="products">
+
+<h2>Available Products..</h2>
+
+<div class="card-container">
+
+
+<div class="card">
+
+<img src="https://png.pngtree.com/png-vector/20240323/ourmid/pngtree-cupcake-png-image_12214604.png">
+
+<h3>Cupcake</h3>
+
+<p>Sweet and Tasty</p>
+
+<button>add product</button>
+
+</div>
+
+
+<div class="card">
+
+<img src="https://static.vecteezy.com/system/resources/thumbnails/036/290/866/small/ai-generated-french-fries-with-dipping-sauce-on-a-transparent-background-ai-png.png">
+
+<h3>French fries</h3>
+
+<p>Crunchy and Texture</p>
+
+<button>add product</button>
+
+</div>
+
+
+<div class="card">
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScYtEyzbggkdu_V17OP3zgM5xv96YiI7vqwg&s">
+
+<h3>Burger</h3>
+
+<p>Larger and Tastier</p>
+
+<button>add product</button>
+
+</div>
+
+
+</div>
+
+</section>
+
+<section class="why">
+
+<h2>why choose us..</h2>
+
+<ul>
+
+<li>Quality</li>
+<li>Fresh</li>
+<li>Healthy</li>
+<li>High packing</li>
+<li>Delivered on time</li>
+<li>Online & Offline</li>
+</ul>
+</section>
+<section class="price">
+
+<h2>Our Prices</h2>
+
+<table>
+
+<tr>
+
+<th>S.no</th>
+<th>Item</th>
+<th>Price</th>
+
+</tr>
+
+<tr>
+
+<td>1</td>
+<td>Cupcake</td>
+<td> <del>180</del>150</td>
+
+</tr>
+
+<tr>
+
+<td>2</td>
+<td>French fries</td>
+<td> <del>120</del> 100</td>
+
+</tr>
+
+<tr>
+
+<td>3</td>
+<td>Burger</td>
+<td><del>250</del> 200</td>
+
+</tr>
+
+</table>
+
+</section>
+<section class="about">
+
+<h2>About us..</h2>
+<p>
+Lorem ipsum dolor sit amet consectetur adipisicing elit.
+Facere quae provident tenetur rerum repudiandae.
+
+</p>
+</section>
+<section class="contact">
+<h2>Contact us..</h2>
+<form>
+Name :
+<input type="text"><br>
+Contact :
+<input type="text"><br>
+
+Address :
+
+<textarea></textarea>
+
+<br>
+
+<button>Submit</button>
+
+</form>
+
+</section>
+
+<footer>
+
+Made with love @Vikranth Goud
+
+</footer>
+
+
+</body>
+</html>
